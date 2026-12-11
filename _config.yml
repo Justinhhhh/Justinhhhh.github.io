@@ -168,7 +168,6 @@ exclude:
   - log
   - node_modules
   - package.json
-  - scripts
   - tmp
   - vendor
 keep_files:
