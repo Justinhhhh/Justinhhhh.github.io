@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.permalink == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="/assets/css/clean.css">
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+<nav>
+  <a class="brand" href="/">Zhiguang (Justin) Han</a>
+  <div><a href="/">Home</a><a href="/cv/">CV</a></div>
+</nav>
+{% if page.permalink == "/" %}{{ content }}{% else %}<article>{% if page.title %}<h1>{{ page.title }}</h1>{% endif %}{{ content }}</article>{% endif %}
+<script src="/assets/js/clean.js"></script>
+<footer>© {{ site.time | date: "%Y" }} Zhiguang (Justin) Han</footer>
+</div>
+</body>
+</html>

@@ -240,6 +240,11 @@
     white-space: nowrap;
   }
 
+  // long locations wrap instead of running into the page content
+  li.author__desktop {
+    white-space: normal;
+  }
+
   a {
     display: block;
     margin-bottom: 5px;
