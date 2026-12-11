@@ -11,10 +11,10 @@ redirect_from:
   <div>
     <h1>Zhiguang (Justin) Han</h1>
     <p class="role">PhD Student, UNSW Sydney</p>
-    <p class="typing"><span id="typed" data-words="Trustworthy LLMs|LLM Agents|Natural Language Processing">Trustworthy LLMs</span></p>
-    <p class="where">Previously: Computer Science, Nanyang Technological University (NTU), Singapore</p>
+    <p class="typing"><span id="typed" data-words="AI Agents|AI Safety|Recursive Self-Improvement|AI for Science">AI Agents</span></p>
+    <p class="where">Previously: B.Comp. in Computer Science, Nanyang Technological University, Singapore</p>
     <div class="links">
-      <a href="mailto:zhan010@e.ntu.edu.sg">Email</a>
+      <a href="mailto:z5777347@ad.unsw.edu.au">Email</a>
       <a href="https://scholar.google.com/citations?user=ape5ZyUAAAAJ&amp;hl=en">Google Scholar</a>
       <a href="https://github.com/Justinhhhh">GitHub</a>
       <a href="https://www.linkedin.com/in/hanzhiguang">LinkedIn</a>
@@ -27,27 +27,22 @@ redirect_from:
   </div>
 </header>
 
-<p>I am a PhD student at UNSW Sydney, working on Natural Language Processing and Trustworthy Large Language Models. My goal is to understand what LLMs and LLM-based agents can and cannot do, and to turn that understanding into AI systems that people can safely rely on.</p>
+<p data-reveal>I am a PhD student in Computer Science and Engineering at UNSW Sydney, supervised by Prof. Jingling Xue, Dr. Qinghua Lu and Dr. Shiping Chen. I received my Bachelor of Computing (Computer Science) from Nanyang Technological University (NTU), where my thesis was supervised by Prof. Yang Liu.</p>
 
-<h2 data-reveal>Research Focus</h2>
+<p data-reveal>Along the way I have been fortunate to work with Prof. Jiaxuan You (University of Illinois Urbana-Champaign), Prof. Farah Benamara (CNRS@CREATE), <a href="https://ambientintelligence.aalto.fi/team_stephan.php">Prof. Stephan Sigg</a> (Aalto University), <a href="https://thomaslin1990.github.io">Dr. Lin Dongyun</a> (A*STAR I2R), Dr. Gao Fei (A*STAR IHPC), <a href="https://i.cs.hku.hk/~heming/">Prof. Heming Cui</a> (HKU) and Dr. Ziyao Liu (NTU Digital Trust Centre).</p>
+
+<h2 data-reveal>Research Interests</h2>
+<p data-reveal>I aim to build AI agents that are capable, safe and able to improve over time. My current interests include:</p>
 <div class="cards">
-  <div class="card" data-reveal><h3>Trustworthy LLMs</h3><p>Probing the limits of model reasoning and safety, including how models fail under adversarial prompting.</p></div>
-  <div class="card" data-reveal><h3>LLM Agents</h3><p>Understanding why agent systems fail, which step is responsible, and how agents can improve from experience.</p></div>
-  <div class="card" data-reveal><h3>High-Stakes Applications</h3><p>Making LLM-assisted judgments more transparent in areas such as health, law and decision-making.</p></div>
+  <div class="card" data-reveal><h3>Reliable LLM Agents</h3><ul><li>Failure observability, attribution and recovery</li><li>Agent safety</li><li>Routing across tools and agents</li></ul></div>
+  <div class="card" data-reveal><h3>Self-Improving AI</h3><ul><li>Recursive self-improvement (RSI)</li><li>Agents that learn from experience</li></ul></div>
+  <div class="card" data-reveal><h3>AI for Software and Science</h3><ul><li>AI for software engineering (AI4SE)</li><li>AI for science</li></ul></div>
 </div>
 
-<h2 data-reveal>Experience</h2>
-<ul class="timeline" data-reveal>
-  <li><time>2025 – 2026</time><span>Student Researcher, CNRS@CREATE, Singapore</span></li>
-  <li><time>2024 – 2025</time><span>National Central University, Taiwan · Digital Trust Centre, NTU</span></li>
-  <li><time>2024</time><span>Aalto University, Finland · A*STAR I2R, Singapore</span></li>
-  <li><time>2023 – 2024</time><span>The University of Hong Kong · A*STAR IHPC, Singapore</span></li>
-</ul>
-
-<p>I am grateful to have been supervised by <a href="https://i.cs.hku.hk/~heming/">Prof. Cui</a>, <a href="https://sites.google.com/view/yutingsong/home">Dr. Song</a>, <a href="https://thomaslin1990.github.io">Dr. Lin</a> and <a href="https://ambientintelligence.aalto.fi/team_stephan.php">Prof. Stephan</a>, and to have met incredible people all over the world.</p>
+<p data-reveal>Feel free to <a href="mailto:z5777347@ad.unsw.edu.au">contact me</a> if you are interested in collaborating.</p>
 
 <h2 data-reveal>Beyond Research</h2>
-<p>AI, coding, hiking, politics, history, K-pop and anime.</p>
+<p>Travelling, working out, history, economics, politics, K-pop and anime.</p>
 
 <script>
 // Numbers come from the daily "Update Scholar stats" GitHub Action.
