@@ -1,5 +1,17 @@
 (function () {
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Count-up used by the citation numbers
+  window.countUp = function (el, to) {
+    if (still) { el.textContent = to; return; }
+    var start = null;
+    requestAnimationFrame(function step(t) {
+      start = start || t;
+      var p = Math.min((t - start) / 1200, 1);
+      el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    });
+  };
   if (still) return;
 
   // Fade sections in as they scroll into view

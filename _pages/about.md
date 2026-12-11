@@ -20,6 +20,10 @@ redirect_from:
       <a href="https://www.linkedin.com/in/hanzhiguang">LinkedIn</a>
       <a href="/assets/CV.pdf">CV</a>
     </div>
+    <div class="stats" id="scholar-stats" hidden>
+      <span class="pill">Citations <b id="citations"></b></span>
+      <span class="pill">h-index <b id="hindex"></b></span>
+    </div>
   </div>
 </header>
 
@@ -39,3 +43,15 @@ redirect_from:
 
 <h2 data-reveal>Beyond Research</h2>
 <p>Travelling, working out, history, economics, politics, K-pop and anime.</p>
+
+<script>
+// Numbers come from the weekly "Update Scholar stats" GitHub Action.
+fetch('https://raw.githubusercontent.com/Justinhhhh/Justinhhhh.github.io/scholar-stats/scholar.json', {cache: 'no-cache'})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(d => {
+    countUp(document.getElementById('citations'), d.citedby);
+    countUp(document.getElementById('hindex'), d.hindex);
+    document.getElementById('scholar-stats').hidden = false;
+  })
+  .catch(() => {});
+</script>
